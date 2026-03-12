@@ -26,6 +26,13 @@
   --breakpoint-xxl: 2138px;
 }
 
+/* Switch to Cairo when Arabic/RTL is active */
+html[lang="ar"],
+html[dir="rtl"] {
+  --font-heading: "Cairo", sans-serif;
+  --font-body: "Cairo", sans-serif;
+}
+
 @custom-variant light (&:where(.v-theme--light, .v-theme--light *));
 @custom-variant dark (&:where(.v-theme--dark, .v-theme--dark *));
 

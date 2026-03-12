@@ -1,10 +1,3 @@
-/**
- * router/index.ts
- *
- * Manual routes for ./src/pages/*.vue
- */
-
-// Composables
 import { createRouter, createWebHistory } from 'vue-router'
 import Index from '@/pages/index.vue'
 
@@ -14,6 +7,10 @@ const router = createRouter({
     {
       path: '/',
       component: Index,
+    },
+    {
+      path: '/health',
+      component: () => import('@/pages/health.vue'),
     },
   ],
 })
