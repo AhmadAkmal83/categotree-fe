@@ -1,0 +1,41 @@
+services:
+  categotree-fe-proxy:
+    image: nginx:1.29.6-alpine-slim
+    ports:
+      - "${DEV_PORT}:80"
+      - "${PROD_PORT}:81"
+    networks:
+      - categotree_fe_network
+    volumes:
+      - ./.docker/proxy/conf.d:/etc/nginx/conf.d:ro
+      - ./:/srv/categotree-fe:ro
+    restart: unless-stopped
+    depends_on:
+      categotree-fe-app:
+        condition: service_healthy
+
+  categotree-fe-app:
+    image: ${COMPOSE_PROJECT_NAME}-vuetify4:1.0
+    pull_policy: build
+    build:
+      context: .
+      dockerfile: ./.docker/build/Dockerfile
+    working_dir: /srv/categotree-fe
+    networks:
+      - categotree_fe_network
+    environment:
+      - HOME=/home/node
+    volumes:
+      - ./:/srv/categotree-fe:rw
+    restart: unless-stopped
+    command: sleep infinity
+    healthcheck:
+      test: ["CMD", "node", "-v"]
+      interval: 10s
+      timeout: 5s
+      retries: 3
+      start_period: 2s
+
+networks:
+  categotree_fe_network:
+    name: categotree_fe_network
