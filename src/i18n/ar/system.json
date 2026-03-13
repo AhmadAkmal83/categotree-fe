@@ -1,3 +1,13 @@
 {
-  "up": "النظام يعمل بنجاح"
+  "actions": {
+    "toggleNavigation": "تبديل قائمة التنقل",
+    "toggleTheme": "تبديل المظهر",
+    "changeLanguage": "تغيير اللغة"
+  },
+  "nav": {
+    "skipToMainContent": "التخطي إلى المحتوى الرئيسي",
+    "mainNavigation": "التنقل الرئيسي",
+    "home": "الرئيسية",
+    "health": "الحالة"
+  }
 }

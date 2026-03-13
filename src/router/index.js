@@ -7,10 +7,16 @@ const router = createRouter({
     {
       path: '/',
       component: Index,
+      meta: {
+        titleKey: 'system.nav.home',
+      },
     },
     {
       path: '/health',
       component: () => import('@/pages/health.vue'),
+      meta: {
+        titleKey: 'system.nav.health',
+      },
     },
   ],
 })

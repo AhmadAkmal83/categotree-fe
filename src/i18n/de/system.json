@@ -1,3 +1,13 @@
 {
-  "up": "System ist betriebsbereit"
+  "actions": {
+    "toggleNavigation": "Navigationsmenü umschalten",
+    "toggleTheme": "Design umschalten",
+    "changeLanguage": "Sprache ändern"
+  },
+  "nav": {
+    "skipToMainContent": "Zum Hauptinhalt springen",
+    "mainNavigation": "Hauptnavigation",
+    "home": "Startseite",
+    "health": "Systemstatus"
+  }
 }

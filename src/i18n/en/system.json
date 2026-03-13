@@ -1,3 +1,13 @@
 {
-  "up": "System is operational"
+  "actions": {
+    "toggleNavigation": "Toggle navigation menu",
+    "toggleTheme": "Toggle theme",
+    "changeLanguage": "Change language"
+  },
+  "nav": {
+    "skipToMainContent": "Skip to main content",
+    "mainNavigation": "Main navigation",
+    "home": "Home",
+    "health": "Health"
+  }
 }
