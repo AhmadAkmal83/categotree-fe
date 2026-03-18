@@ -7,13 +7,13 @@
     <v-list nav>
       <v-list-item
         class="p-2"
-        prepend-icon="mdi-home-outline"
+        :prepend-icon="mdiHomeOutline"
         :title="$t('system.nav.home')"
         to="/"
       />
       <v-list-item
         class="p-2"
-        prepend-icon="mdi-heart-pulse"
+        :prepend-icon="mdiHeartPulse"
         :title="$t('system.nav.health')"
         to="/health"
       />
@@ -22,5 +22,7 @@
 </template>
 
 <script setup>
+import { mdiHeartPulse, mdiHomeOutline } from '@mdi/js'
+
 const drawer = defineModel()
 </script>

@@ -18,9 +18,7 @@
       icon
       @click="toggleTheme"
     >
-      <v-icon aria-hidden="true">
-        {{ isDark ? 'mdi-weather-night' : 'mdi-weather-sunny' }}
-      </v-icon>
+      <v-icon aria-hidden="true" :icon="isDark ? mdiWeatherNight : mdiWeatherSunny" />
     </v-btn>
 
     <v-menu>
@@ -32,7 +30,7 @@
           variant="text"
         >
           {{ uiStore.currentLocale.code }}
-          <v-icon aria-hidden="true" end>mdi-chevron-down</v-icon>
+          <v-icon aria-hidden="true" end :icon="mdiChevronDown" />
         </v-btn>
       </template>
 
@@ -41,6 +39,8 @@
           v-for="loc in supportedLocales"
           :key="loc.code"
           :active="uiStore.currentLocale.code === loc.code"
+          :dir="loc.dir"
+          :lang="loc.code"
           @click="setLanguage(loc)"
         >
           <v-list-item-title class="px-2">{{ loc.name }}</v-list-item-title>
@@ -51,6 +51,7 @@
 </template>
 
 <script setup>
+import { mdiChevronDown, mdiWeatherNight, mdiWeatherSunny } from '@mdi/js'
 import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 import { useTheme } from 'vuetify'

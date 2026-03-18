@@ -33,7 +33,7 @@ export default defineConfig({
     ],
   },
   optimizeDeps: {
-    include: ['vue', 'vue-router', 'vuetify'],
+    include: ['vue', 'vue-router'],
   },
   server: {
     port: 3000,

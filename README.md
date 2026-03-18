@@ -4,12 +4,31 @@
 
 #### Table of Contents:
 
+- **TL;DR**
 - **Running The Application**
     - Prerequisites, Build & Run, Shell Access, Stop
 - **Interacting With The Application**
     - Web Access
 - **Notes**
     - Create a Shell Alias
+
+---
+
+## TL;DR
+
+```bash
+git clone https://github.com/AhmadAkmal83/categotree-fe.git
+cd categotree-fe
+cp .env.example .env && cp .docker/.env.example .docker/.env
+docker compose --env-file .docker/.env up -d --build
+docker compose --env-file .docker/.env exec categotree-fe-app bash
+
+# Now that you are in the container's shell:
+npm install
+npm run build
+```
+
+The application should now be reachable from [http://localhost:9999](http://localhost:9999) and connectivity with the backend can be checked from [http://localhost:9999/health](http://localhost:9999/health)
 
 ---
 
@@ -21,16 +40,23 @@
 
 ### Build & Run
 
-All `docker compose` commands must run from the cloned repository directory.
-
 Consider adding a bash alias to `docker compose --env-file .docker/.env` as shown later in the **Notes** section.
 
-**Step 1:** Create Docker environment files
+**Step 1:** Clone the repository
+
+```bash
+git clone https://github.com/AhmadAkmal83/categotree-fe.git
+# Or using SSH: git clone git@github.com:AhmadAkmal83/categotree-fe.git
+
+cd categotree-fe
+```
+
+**Step 2:** Create Docker environment files
 ```bash
 cp .docker/.env.example .docker/.env
 ```
 
-**Step 2:** Build & Start the Containers
+**Step 3:** Build & Start the Containers
 ```bash
 docker compose --env-file .docker/.env up -d --build
 ```
@@ -40,7 +66,7 @@ The first build might take a while because the following images will be download
 - node:24.14.0-trixie-slim (76.69 MB ~ 83.33 MB)
 - nginx:1.29.6-alpine-slim (5.24 MB ~ 5.47 MB)
 
-**Step 3:** Install Dependencies & Setup
+**Step 4:** Install Dependencies & Setup
 ```bash
 docker compose --env-file .docker/.env exec categotree-fe-app npm install
 
@@ -78,18 +104,20 @@ docker compose --env-file .docker/.env down
 ## Interacting With The Application
 ### Web Access
 
-- HMR build (Development): [http://localhost:8888](http://localhost:8888) - Requires `npm run dev` to be *active* in the container's shell.
-- Static build (Production): [http://localhost:9999](http://localhost:9999) - Requires running `npm run build` at least once from the container's shell
+- HMR build (Development): Requires `npm run dev` to be *active* in the container's shell.
+    - Home: [http://localhost:8888](http://localhost:8888)
+    - Health: [http://localhost:8888/health](http://localhost:8888/health)
+- Static build (Production): Requires running `npm run build` at least once from the container's shell
+    - Home: [http://localhost:9999](http://localhost:9999)
+    - Health: [http://localhost:9999/health](http://localhost:9999/health)
 
-*Note: Both external ports can be customized via `PROD_PORT` and `DEV_PORT` in `.docker/.env`. If you change `DEV_PORT`, you must also update `server.hmr.clientPort` in `vite.config.mjs` to match your new port so live-reloading continues to work!*
+*Both external ports can be customized via `PROD_PORT` and `DEV_PORT` in `.docker/.env`. If you change `DEV_PORT`, you must also update `server.hmr.clientPort` in `vite.config.mjs` to match your new port so live-reloading continues to work!*
 
 ---
 
 ## Notes
 
 ### Create a Shell Alias
-
-All `docker compose` commands require explicitly defining the docker environment file location (`.docker/.env`) to keep the project's root clean.
 
 Creating an alias is highly recommended if you will be issuing these commands frequently. Choose **one** of the options below:
 

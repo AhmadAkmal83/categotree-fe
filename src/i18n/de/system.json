@@ -2,12 +2,18 @@
   "actions": {
     "toggleNavigation": "Navigationsmenü umschalten",
     "toggleTheme": "Design umschalten",
-    "changeLanguage": "Sprache ändern"
+    "changeLanguage": "Sprache ändern",
+    "retry": "Erneut versuchen"
   },
   "nav": {
     "skipToMainContent": "Zum Hauptinhalt springen",
     "mainNavigation": "Hauptnavigation",
     "home": "Startseite",
     "health": "Systemstatus"
+  },
+  "errors": {
+    "network": "Verbindung zum Server fehlgeschlagen. Bitte überprüfen Sie Ihre Internetverbindung oder versuchen Sie es später noch einmal.",
+    "server": "Auf dem Server ist ein Fehler aufgetreten. Bitte versuchen Sie es später noch einmal.",
+    "unexpected": "Ein unerwarteter Fehler ist aufgetreten."
   }
 }
