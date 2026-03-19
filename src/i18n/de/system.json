@@ -3,6 +3,12 @@
     "toggleNavigation": "Navigationsmenü umschalten",
     "toggleTheme": "Design umschalten",
     "changeLanguage": "Sprache ändern",
+    "rename": "Umbenennen",
+    "move": "Verschieben",
+    "delete": "Löschen",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
     "retry": "Erneut versuchen"
   },
   "nav": {

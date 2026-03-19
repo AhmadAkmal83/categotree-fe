@@ -1,0 +1,14 @@
+{
+  "title": "Kategorien",
+  "empty": "Keine Kategorien gefunden.",
+  "add": "Kategorie hinzufügen",
+  "addChild": "Unterkategorie hinzufügen",
+  "name": "Kategoriename",
+  "parent": "Übergeordnete Kategorie",
+  "rootCategory": "-- Hauptkategorie (Kein Übergeordnetes) --",
+  "dialogs": {
+    "deleteTitle": "Kategorie löschen?",
+    "deleteText": "Sind Sie sicher, dass Sie diese Kategorie löschen möchten? Alle Unterkategorien werden ebenfalls dauerhaft gelöscht.",
+    "moveTitle": "Kategorie verschieben"
+  }
+}

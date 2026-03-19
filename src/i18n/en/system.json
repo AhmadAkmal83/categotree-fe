@@ -3,6 +3,12 @@
     "toggleNavigation": "Toggle navigation menu",
     "toggleTheme": "Toggle theme",
     "changeLanguage": "Change language",
+    "rename": "Rename",
+    "move": "Move",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
     "retry": "Retry"
   },
   "nav": {

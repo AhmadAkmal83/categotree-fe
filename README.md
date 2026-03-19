@@ -1,6 +1,8 @@
-# Vuetify Sandbox Containers
+# Hierarchical Tree Management Sandbox (frontend)
 
-**Vuetify v4.0.1** containerized using **Docker** with support for **Node 24.14** and **Nginx 1.29**.
+Implementation for localized and accessible hierarchical tree management view, with guards against circular referencing and exceeding maximum depth.
+
+**Vuetify v4.0.1** project, containerized using **Docker** with support for **Node 24.14** and **Nginx 1.29**.
 
 #### Table of Contents:
 

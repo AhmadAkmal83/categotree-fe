@@ -1,0 +1,14 @@
+{
+  "title": "Categories",
+  "empty": "No categories found.",
+  "add": "Add Category",
+  "addChild": "Add Child",
+  "name": "Category Name",
+  "parent": "Parent Category",
+  "rootCategory": "-- Root Category (No Parent) --",
+  "dialogs": {
+    "deleteTitle": "Delete Category?",
+    "deleteText": "Are you sure you want to delete this category? All sub-categories will also be permanently deleted.",
+    "moveTitle": "Move Category"
+  }
+}

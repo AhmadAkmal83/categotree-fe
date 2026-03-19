@@ -3,6 +3,12 @@
     "toggleNavigation": "تبديل قائمة التنقل",
     "toggleTheme": "تبديل المظهر",
     "changeLanguage": "تغيير اللغة",
+    "rename": "إعادة تسمية",
+    "move": "نقل",
+    "delete": "حذف",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "confirm": "تأكيد",
     "retry": "إعادة المحاولة"
   },
   "nav": {
